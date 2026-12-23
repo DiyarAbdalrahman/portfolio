@@ -1,0 +1,3 @@
+deploy/server.local
+.DS_Store
+*.local
